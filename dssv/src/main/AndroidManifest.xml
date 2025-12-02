@@ -19,6 +19,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity android:name=".AddStudentActivity" android:label="Thêm sinh viên mới"/>
+
+        <activity android:name=".DetailActivity" android:label="Thông tin chi tiết"/>
     </application>
 
 </manifest>
